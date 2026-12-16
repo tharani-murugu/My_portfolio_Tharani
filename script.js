@@ -7,7 +7,7 @@ menuToggle.addEventListener("click", () => {
 });
 
 var typed = new Typed('.typed', {
-  strings: ["Front-End Developer","Java Developer"],
+  strings: ["Python Backend Developer","Frappe Framework Developer"],
   typeSpeed: 100,
   backSpeed: 50,
   backDelay: 1500,
