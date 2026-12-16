@@ -168,6 +168,9 @@ h2 {
 }
 
 /* About Section */
+#heading1{
+    font-size: 18px;
+}
 #about {
     padding-left: 8%;
     padding-right: 8%;
